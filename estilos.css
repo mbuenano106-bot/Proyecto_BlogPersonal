@@ -1,0 +1,353 @@
+/* ==========================================
+   1. CONFIGURACIÓN GENERAL Y FUENTES
+   ========================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Gris muy claro de fondo */
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor principal para las secciones */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff; /* Fondo blanco para el contenido */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Sombra suave */
+}
+
+h1, h2, h3 {
+    color: #1a252f; /* Azul oscuro elegante */
+}
+
+p {
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+/* ==========================================
+   2. BARRA DE NAVEGACIÓN (NAV)
+   ========================================== */
+nav {
+    background-color: #1a252f; /* Azul oscuro */
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4db6ac; /* Turquesa llamativo */
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #b0bec5; /* Gris claro */
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 5px;
+}
+
+/* Efecto al pasar el mouse y página activa */
+nav ul li a:hover, nav ul li a.activo {
+    color: #ffffff;
+    border-bottom: 2px solid #4db6ac; /* Línea turquesa abajo */
+}
+
+/* ==========================================
+   3. ESTILOS DE LA PÁGINA DE INICIO (index.html)
+   ========================================== */
+#inicio {
+    text-align: center;
+}
+
+#inicio figure img {
+    border-radius: 15px;
+    margin: 15px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nombre {
+    color: #4db6ac; /* Tu nombre resaltado en turquesa */
+    font-weight: bold;
+}
+
+/* Botón interactivo "Conóceme más" */
+.boton {
+    display: inline-block;
+    background-color: #4db6ac;
+    color: #ffffff;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.boton:hover {
+    background-color: #00897b; /* Turquesa más oscuro */
+    transform: translateY(-2px); /* Se eleva un poquito */
+}
+
+/* ==========================================
+   4. ESTILOS DE SOBRE MÍ (sobre-mi.html)
+   ========================================== */
+.perfil {
+    display: flex;
+    align-items: center;
+    background-color: #e0f2f1; /* Fondo celeste/turquesa muy suave */
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 35px;
+}
+
+.avatar {
+    margin-right: 25px;
+    background: #ffffff;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.avatar img {
+    border-radius: 50%;
+}
+
+/* --- LOS CUADRITOS INTERACTIVOS PARA TUS FOTOS --- */
+.mis-fotos-seccion {
+    margin: 30px 0;
+}
+
+.galeria-fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px; /* Espacio entre los cuadritos */
+    margin-top: 15px;
+}
+
+.cuadrito-foto {
+    background-color: #ffffff;
+    border: 3px solid #1a252f; /* Borde azul oscuro */
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 1 / 1; /* Cuadrados perfectos siempre */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+/* Efecto genial al pasar el mouse por encima del cuadrito */
+.cuadrito-foto:hover {
+    transform: scale(1.06); /* Crece un poquito */
+    border-color: #4db6ac; /* El borde cambia a turquesa */
+    box-shadow: 0 6px 15px rgba(77, 182, 172, 0.4); /* Brillo turquesa */
+}
+
+.cuadrito-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajusta tus imágenes para que no se deformen */
+}
+
+.intereses-seccion ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.intereses-seccion ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #455a64;
+}
+
+/* ==========================================
+   5. ESTILOS DE HOBBIES (hobbies.html)
+   ========================================== */
+.panel {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+/* Invierte el orden (imagen a la derecha) */
+.panel.invertido {
+    flex-direction: row-reverse;
+}
+
+.panel img {
+    width: 40%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.panel-info {
+    padding: 25px;
+    width: 60%;
+}
+
+.panel-info h3 {
+    margin-top: 0;
+}
+
+/* ==========================================
+   6. ESTILOS DE EDUCACIÓN (educacion.html)
+   ========================================== */
+.linea-tiempo {
+    border-left: 4px solid #4db6ac; /* Línea vertical turquesa */
+    padding-left: 25px;
+    margin: 30px 0;
+    position: relative;
+}
+
+.evento {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* Puntito de la línea de tiempo */
+.evento::before {
+    content: '';
+    position: absolute;
+    left: -31px;
+    top: 5px;
+    background-color: #1a252f;
+    border: 3px solid #4db6ac;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.año {
+    font-weight: bold;
+    color: #1a252f;
+    background-color: #e0f2f1;
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#educacion figure {
+    display: inline-block;
+    margin: 15px 10px 0 0;
+}
+
+#educacion figure img {
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ==========================================
+   7. PIE DE PÁGINA (FOOTER)
+   ========================================== */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #1a252f; /* Azul oscuro */
+    color: #b0bec5;
+    font-size: 14px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 5px 0;
+    color: #b0bec5;
+}
+
+.galeria-fotos {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.foto-card {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.foto-card.invertida {
+    flex-direction: row-reverse;
+}
+
+.foto-lado {
+    width: 280px;
+    min-width: 280px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.foto-lado img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.info-lado {
+    padding: 1.5rem 2rem;
+    flex: 1;
+}
+
+.info-lado .numero {
+    font-size: 12px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 6px;
+}
+
+.info-lado .titulo {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.info-lado .desc {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.recuerdos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 3px;
+    width: 280px;
+    min-width: 280px;
+    height: 200px;
+}
